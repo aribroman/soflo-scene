@@ -1,5 +1,5 @@
 {
- "started": "2026-11-28T17:42:24.285908-05:00",
+ "started": "2026-11-29T05:51:35.543249-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -8,13 +8,13 @@
   },
   "hardrock": {
    "ok": true,
-   "raw": 27,
-   "secs": 9.1,
+   "raw": 26,
+   "secs": 4.5,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 306,
+   "raw": 305,
    "secs": 1.0,
    "detail": {
     "www.hollywoodfl.org#27": 115,
@@ -23,7 +23,7 @@
     "www.hallandalebeachfl.gov#41": 10,
     "www.wiltonmanors.gov#34": 26,
     "www.oaklandparkfl.gov#31": 5,
-    "www.myboca.us#45": 101,
+    "www.myboca.us#45": 100,
     "www.myboca.us#48": 17,
     "www.myboca.us#60": 0,
     "www.boynton-beach.org#25": 4,
@@ -36,49 +36,49 @@
   "kaseya": {
    "ok": true,
    "raw": 37,
-   "secs": 10.1,
+   "secs": 9.3,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 99,
-   "secs": 21.5,
+   "raw": 98,
+   "secs": 24.5,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 453,
-   "secs": 47.9,
+   "raw": 563,
+   "secs": 62.6,
    "detail": {
     "miamibeachfl": [
-     379,
+     383,
      101
     ],
     "bandshell": [
-     22,
-     22
+     21,
+     21
     ],
     "downtownwpb": [
-     261,
-     198
+     375,
+     312
     ],
     "wynwood": [
-     259,
-     63
+     250,
+     61
     ],
     "frost": [
      19,
      11
     ],
     "artsgarage": [
-     60,
-     58
+     59,
+     57
     ]
    }
   },
   "venues": {
    "ok": true,
-   "raw": 43,
+   "raw": 42,
    "secs": 5.8,
    "detail": null
   }
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 2,
+ "new_today": 22,
  "feed_after_dedupe": {
-  "tribe": 136,
-  "ical": 97,
+  "tribe": 149,
+  "ical": 96,
   "venues": 41,
-  "hardrock": 23,
-  "eventbrite": 289,
-  "kravis": 92,
+  "hardrock": 24,
+  "eventbrite": 254,
+  "kravis": 91,
   "kaseya": 35
  },
- "covered_by_picks": 44,
+ "covered_by_picks": 39,
  "library_non_events_dropped": 0,
- "library": 385,
+ "library": 381,
  "curated": 89,
- "feed": 713,
- "total": 802,
- "free": 182,
- "paid": 501,
- "other": 119,
- "updated": "2026-11-28T22:43:17Z",
- "bytes": 835889,
- "finished": "2026-11-28T17:43:17.400541-05:00"
+ "feed": 690,
+ "total": 779,
+ "free": 181,
+ "paid": 478,
+ "other": 120,
+ "updated": "2026-11-29T10:52:43Z",
+ "bytes": 820085,
+ "finished": "2026-11-29T05:52:43.093042-05:00"
 }
