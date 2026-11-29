@@ -1,5 +1,5 @@
 {
- "started": "2026-11-29T05:51:35.543249-05:00",
+ "started": "2026-11-29T17:45:21.102062-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -8,16 +8,16 @@
   },
   "hardrock": {
    "ok": true,
-   "raw": 26,
-   "secs": 4.5,
+   "raw": 27,
+   "secs": 5.7,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 305,
+   "raw": 303,
    "secs": 1.0,
    "detail": {
-    "www.hollywoodfl.org#27": 115,
+    "www.hollywoodfl.org#27": 113,
     "www.ppines.com#27": 4,
     "www.deerfield-beach.com#24": 9,
     "www.hallandalebeachfl.gov#41": 10,
@@ -36,19 +36,19 @@
   "kaseya": {
    "ok": true,
    "raw": 37,
-   "secs": 9.3,
+   "secs": 12.6,
    "detail": null
   },
   "kravis": {
    "ok": true,
    "raw": 98,
-   "secs": 24.5,
+   "secs": 18.1,
    "detail": null
   },
   "tribe": {
    "ok": true,
    "raw": 563,
-   "secs": 62.6,
+   "secs": 48.6,
    "detail": {
     "miamibeachfl": [
      383,
@@ -78,8 +78,8 @@
   },
   "venues": {
    "ok": true,
-   "raw": 42,
-   "secs": 5.8,
+   "raw": 45,
+   "secs": 7.1,
    "detail": null
   }
  },
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 22,
+ "new_today": 26,
  "feed_after_dedupe": {
   "tribe": 149,
-  "ical": 96,
-  "venues": 41,
-  "hardrock": 24,
+  "ical": 94,
+  "venues": 44,
+  "hardrock": 23,
   "eventbrite": 254,
   "kravis": 91,
   "kaseya": 35
  },
- "covered_by_picks": 39,
+ "covered_by_picks": 41,
  "library_non_events_dropped": 0,
- "library": 381,
+ "library": 382,
  "curated": 89,
  "feed": 690,
  "total": 779,
  "free": 181,
- "paid": 478,
- "other": 120,
- "updated": "2026-11-29T10:52:43Z",
- "bytes": 820085,
- "finished": "2026-11-29T05:52:43.093042-05:00"
+ "paid": 480,
+ "other": 118,
+ "updated": "2026-11-29T22:46:14Z",
+ "bytes": 821763,
+ "finished": "2026-11-29T17:46:14.587139-05:00"
 }
