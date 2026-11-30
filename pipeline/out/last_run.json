@@ -1,5 +1,5 @@
 {
- "started": "2026-11-29T17:45:21.102062-05:00",
+ "started": "2026-11-30T06:10:40.752635-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -8,19 +8,19 @@
   },
   "hardrock": {
    "ok": true,
-   "raw": 27,
-   "secs": 5.7,
+   "raw": 26,
+   "secs": 4.2,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 303,
+   "raw": 304,
    "secs": 1.0,
    "detail": {
     "www.hollywoodfl.org#27": 113,
     "www.ppines.com#27": 4,
     "www.deerfield-beach.com#24": 9,
-    "www.hallandalebeachfl.gov#41": 10,
+    "www.hallandalebeachfl.gov#41": 11,
     "www.wiltonmanors.gov#34": 26,
     "www.oaklandparkfl.gov#31": 5,
     "www.myboca.us#45": 100,
@@ -36,39 +36,39 @@
   "kaseya": {
    "ok": true,
    "raw": 37,
-   "secs": 12.6,
+   "secs": 9.9,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 98,
-   "secs": 18.1,
+   "raw": 96,
+   "secs": 17.8,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 563,
-   "secs": 48.6,
+   "raw": 552,
+   "secs": 49.0,
    "detail": {
     "miamibeachfl": [
-     383,
-     101
+     377,
+     95
     ],
     "bandshell": [
      21,
      21
     ],
     "downtownwpb": [
-     375,
-     312
+     374,
+     310
     ],
     "wynwood": [
-     250,
-     61
+     240,
+     59
     ],
     "frost": [
-     19,
-     11
+     18,
+     10
     ],
     "artsgarage": [
      59,
@@ -78,8 +78,8 @@
   },
   "venues": {
    "ok": true,
-   "raw": 45,
-   "secs": 7.1,
+   "raw": 46,
+   "secs": 4.0,
    "detail": null
   }
  },
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 26,
+ "new_today": 4,
  "feed_after_dedupe": {
-  "tribe": 149,
+  "tribe": 147,
   "ical": 94,
-  "venues": 44,
+  "venues": 45,
   "hardrock": 23,
-  "eventbrite": 254,
-  "kravis": 91,
+  "eventbrite": 236,
+  "kravis": 89,
   "kaseya": 35
  },
- "covered_by_picks": 41,
+ "covered_by_picks": 39,
  "library_non_events_dropped": 0,
- "library": 382,
- "curated": 89,
- "feed": 690,
- "total": 779,
- "free": 181,
- "paid": 480,
- "other": 118,
- "updated": "2026-11-29T22:46:14Z",
- "bytes": 821763,
- "finished": "2026-11-29T17:46:14.587139-05:00"
+ "library": 386,
+ "curated": 87,
+ "feed": 669,
+ "total": 756,
+ "free": 173,
+ "paid": 466,
+ "other": 117,
+ "updated": "2026-11-30T11:11:35Z",
+ "bytes": 808320,
+ "finished": "2026-11-30T06:11:35.344388-05:00"
 }
