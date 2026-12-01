@@ -1,5 +1,5 @@
 {
- "started": "2026-11-30T18:08:23.301728-05:00",
+ "started": "2026-12-01T07:08:48.569517-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,13 +9,13 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 3.9,
+   "secs": 5.2,
    "detail": null
   },
   "ical": {
    "ok": true,
    "raw": 303,
-   "secs": 0.9,
+   "secs": 1.0,
    "detail": {
     "www.hollywoodfl.org#27": 113,
     "www.ppines.com#27": 4,
@@ -42,17 +42,17 @@
   "kravis": {
    "ok": true,
    "raw": 96,
-   "secs": 7.7,
+   "secs": 3.5,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 552,
-   "secs": 117.2,
+   "raw": 549,
+   "secs": 54.3,
    "detail": {
     "miamibeachfl": [
-     392,
-     95
+     384,
+     93
     ],
     "bandshell": [
      21,
@@ -60,10 +60,10 @@
     ],
     "downtownwpb": [
      374,
-     310
+     309
     ],
     "wynwood": [
-     240,
+     238,
      59
     ],
     "frost": [
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 12,
+ "new_today": 0,
  "feed_after_dedupe": {
-  "tribe": 147,
+  "tribe": 145,
   "ical": 96,
   "venues": 45,
   "hardrock": 23,
-  "eventbrite": 236,
+  "eventbrite": 228,
   "kravis": 89,
   "kaseya": 35
  },
- "covered_by_picks": 39,
+ "covered_by_picks": 37,
  "library_non_events_dropped": 0,
- "library": 381,
- "curated": 87,
- "feed": 671,
- "total": 758,
- "free": 173,
- "paid": 466,
+ "library": 373,
+ "curated": 86,
+ "feed": 661,
+ "total": 747,
+ "free": 165,
+ "paid": 463,
  "other": 119,
- "updated": "2026-11-30T23:10:28Z",
- "bytes": 804874,
- "finished": "2026-11-30T18:10:28.761466-05:00"
+ "updated": "2026-12-01T12:09:48Z",
+ "bytes": 790482,
+ "finished": "2026-12-01T07:09:48.576897-05:00"
 }
