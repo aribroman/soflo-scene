@@ -1,5 +1,5 @@
 {
- "started": "2026-12-01T07:08:48.569517-05:00",
+ "started": "2026-12-01T18:42:32.566093-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,53 +9,53 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 5.2,
+   "secs": 4.8,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 303,
-   "secs": 1.0,
+   "raw": 308,
+   "secs": 0.9,
    "detail": {
     "www.hollywoodfl.org#27": 113,
     "www.ppines.com#27": 4,
     "www.deerfield-beach.com#24": 9,
-    "www.hallandalebeachfl.gov#41": 11,
+    "www.hallandalebeachfl.gov#41": 16,
     "www.wiltonmanors.gov#34": 26,
     "www.oaklandparkfl.gov#31": 5,
-    "www.myboca.us#45": 98,
+    "www.myboca.us#45": 97,
     "www.myboca.us#48": 17,
     "www.myboca.us#60": 0,
     "www.boynton-beach.org#25": 4,
     "www.village-npb.org#28": 2,
     "www.citynmb.com#14": 3,
-    "www.southmiamifl.gov#23": 7,
+    "www.southmiamifl.gov#23": 8,
     "www.northmiamifl.gov#22": 4
    }
   },
   "kaseya": {
    "ok": true,
    "raw": 37,
-   "secs": 8.8,
+   "secs": 9.1,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 96,
-   "secs": 3.5,
+   "raw": 127,
+   "secs": 27.0,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 549,
-   "secs": 54.3,
+   "raw": 550,
+   "secs": 54.7,
    "detail": {
     "miamibeachfl": [
-     384,
-     93
+     387,
+     94
     ],
     "bandshell": [
-     21,
+     22,
      21
     ],
     "downtownwpb": [
@@ -79,7 +79,7 @@
   "venues": {
    "ok": true,
    "raw": 46,
-   "secs": 5.8,
+   "secs": 6.1,
    "detail": null
   }
  },
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 0,
+ "new_today": 40,
  "feed_after_dedupe": {
-  "tribe": 145,
-  "ical": 96,
+  "tribe": 146,
+  "ical": 103,
   "venues": 45,
   "hardrock": 23,
   "eventbrite": 228,
-  "kravis": 89,
+  "kravis": 120,
   "kaseya": 35
  },
  "covered_by_picks": 37,
  "library_non_events_dropped": 0,
- "library": 373,
+ "library": 374,
  "curated": 86,
- "feed": 661,
- "total": 747,
+ "feed": 700,
+ "total": 786,
  "free": 165,
- "paid": 463,
- "other": 119,
- "updated": "2026-12-01T12:09:48Z",
- "bytes": 790482,
- "finished": "2026-12-01T07:09:48.576897-05:00"
+ "paid": 494,
+ "other": 127,
+ "updated": "2026-12-01T23:43:33Z",
+ "bytes": 815503,
+ "finished": "2026-12-01T18:43:33.877100-05:00"
 }
