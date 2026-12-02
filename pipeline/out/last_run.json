@@ -1,11 +1,10 @@
 {
- "started": "2026-12-02T07:11:04.454511-05:00",
+ "started": "2026-12-02T18:53:19.100455-05:00",
  "sources": {
   "eventbrite": {
-   "ok": true,
-   "raw": 327,
-   "secs": 30.4,
-   "detail": null
+   "ok": false,
+   "error": "RuntimeError: eventbrite: every discovery page failed",
+   "used_last_good": 327
   },
   "hardrock": {
    "ok": true,
@@ -15,16 +14,16 @@
   },
   "ical": {
    "ok": true,
-   "raw": 306,
-   "secs": 1.0,
+   "raw": 308,
+   "secs": 0.9,
    "detail": {
-    "www.hollywoodfl.org#27": 112,
+    "www.hollywoodfl.org#27": 116,
     "www.ppines.com#27": 4,
     "www.deerfield-beach.com#24": 9,
     "www.hallandalebeachfl.gov#41": 16,
     "www.wiltonmanors.gov#34": 26,
     "www.oaklandparkfl.gov#31": 4,
-    "www.myboca.us#45": 97,
+    "www.myboca.us#45": 95,
     "www.myboca.us#48": 17,
     "www.myboca.us#60": 0,
     "www.boynton-beach.org#25": 4,
@@ -37,22 +36,22 @@
   "kaseya": {
    "ok": true,
    "raw": 36,
-   "secs": 9.2,
+   "secs": 10.1,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 125,
-   "secs": 16.8,
+   "raw": 128,
+   "secs": 26.6,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 550,
-   "secs": 62.3,
+   "raw": 567,
+   "secs": 51.2,
    "detail": {
     "miamibeachfl": [
-     378,
+     379,
      94
     ],
     "bandshell": [
@@ -60,8 +59,8 @@
      21
     ],
     "downtownwpb": [
-     374,
-     310
+     394,
+     328
     ],
     "wynwood": [
      236,
@@ -72,40 +71,42 @@
      10
     ],
     "artsgarage": [
-     58,
-     56
+     57,
+     55
     ]
    }
   },
   "venues": {
    "ok": true,
    "raw": 47,
-   "secs": 7.4,
+   "secs": 6.7,
    "detail": null
   }
  },
- "errors": [],
+ "errors": [
+  "eventbrite: RuntimeError: eventbrite: every discovery page failed"
+ ],
  "published": true,
- "new_today": 121,
+ "new_today": 132,
  "feed_after_dedupe": {
-  "tribe": 146,
-  "ical": 100,
+  "tribe": 149,
+  "ical": 104,
   "venues": 46,
   "hardrock": 23,
   "eventbrite": 305,
-  "kravis": 118,
+  "kravis": 121,
   "kaseya": 34
  },
  "covered_by_picks": 39,
  "library_non_events_dropped": 0,
- "library": 360,
+ "library": 371,
  "curated": 84,
- "feed": 772,
- "total": 856,
- "free": 176,
- "paid": 555,
- "other": 125,
- "updated": "2026-12-02T12:12:11Z",
- "bytes": 853390,
- "finished": "2026-12-02T07:12:11.506058-05:00"
+ "feed": 782,
+ "total": 866,
+ "free": 180,
+ "paid": 553,
+ "other": 133,
+ "updated": "2026-12-02T23:54:16Z",
+ "bytes": 868662,
+ "finished": "2026-12-02T18:54:16.248317-05:00"
 }
