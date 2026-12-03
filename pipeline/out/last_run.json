@@ -1,5 +1,5 @@
 {
- "started": "2026-12-03T07:19:43.406721-05:00",
+ "started": "2026-12-03T18:44:18.348550-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,21 +9,21 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 4.5,
+   "secs": 3.6,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 306,
-   "secs": 2.0,
+   "raw": 308,
+   "secs": 0.8,
    "detail": {
-    "www.hollywoodfl.org#27": 116,
+    "www.hollywoodfl.org#27": 115,
     "www.ppines.com#27": 4,
-    "www.deerfield-beach.com#24": 9,
-    "www.hallandalebeachfl.gov#41": 16,
+    "www.deerfield-beach.com#24": 12,
+    "www.hallandalebeachfl.gov#41": 18,
     "www.wiltonmanors.gov#34": 26,
-    "www.oaklandparkfl.gov#31": 3,
-    "www.myboca.us#45": 95,
+    "www.oaklandparkfl.gov#31": 4,
+    "www.myboca.us#45": 92,
     "www.myboca.us#48": 17,
     "www.myboca.us#60": 0,
     "www.boynton-beach.org#25": 4,
@@ -36,22 +36,22 @@
   "kaseya": {
    "ok": true,
    "raw": 36,
-   "secs": 9.4,
+   "secs": 8.2,
    "detail": null
   },
   "kravis": {
    "ok": true,
    "raw": 127,
-   "secs": 4.4,
+   "secs": 30.7,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 564,
-   "secs": 54.4,
+   "raw": 565,
+   "secs": 50.5,
    "detail": {
     "miamibeachfl": [
-     369,
+     376,
      94
     ],
     "bandshell": [
@@ -59,8 +59,8 @@
      21
     ],
     "downtownwpb": [
-     391,
-     325
+     392,
+     326
     ],
     "wynwood": [
      236,
@@ -79,7 +79,7 @@
   "venues": {
    "ok": true,
    "raw": 47,
-   "secs": 6.5,
+   "secs": 5.2,
    "detail": null
   }
  },
@@ -87,10 +87,10 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 3,
+ "new_today": 7,
  "feed_after_dedupe": {
-  "tribe": 150,
-  "ical": 102,
+  "tribe": 151,
+  "ical": 104,
   "venues": 46,
   "hardrock": 23,
   "eventbrite": 282,
@@ -99,14 +99,14 @@
  },
  "covered_by_picks": 38,
  "library_non_events_dropped": 0,
- "library": 356,
+ "library": 349,
  "curated": 83,
- "feed": 758,
- "total": 841,
+ "feed": 761,
+ "total": 844,
  "free": 171,
- "paid": 540,
- "other": 130,
- "updated": "2026-12-03T12:20:43Z",
- "bytes": 841071,
- "finished": "2026-12-03T07:20:43.380808-05:00"
+ "paid": 541,
+ "other": 132,
+ "updated": "2026-12-03T23:45:14Z",
+ "bytes": 837662,
+ "finished": "2026-12-03T18:45:14.279689-05:00"
 }
