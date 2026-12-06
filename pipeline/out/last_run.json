@@ -1,5 +1,5 @@
 {
- "started": "2026-12-05T13:44:02.655826-05:00",
+ "started": "2026-12-05T22:08:15.735694-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,21 +9,21 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 5.4,
+   "secs": 7.9,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 297,
+   "raw": 293,
    "secs": 1.0,
    "detail": {
-    "www.hollywoodfl.org#27": 111,
-    "www.ppines.com#27": 3,
+    "www.hollywoodfl.org#27": 110,
+    "www.ppines.com#27": 2,
     "www.deerfield-beach.com#24": 11,
     "www.hallandalebeachfl.gov#41": 17,
     "www.wiltonmanors.gov#34": 25,
-    "www.oaklandparkfl.gov#31": 4,
-    "www.myboca.us#45": 89,
+    "www.oaklandparkfl.gov#31": 3,
+    "www.myboca.us#45": 88,
     "www.myboca.us#48": 17,
     "www.myboca.us#60": 0,
     "www.boynton-beach.org#25": 4,
@@ -36,19 +36,19 @@
   "kaseya": {
    "ok": true,
    "raw": 35,
-   "secs": 9.5,
+   "secs": 7.8,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 126,
-   "secs": 36.0,
+   "raw": 124,
+   "secs": 29.7,
    "detail": null
   },
   "tribe": {
    "ok": true,
    "raw": 559,
-   "secs": 74.9,
+   "secs": 54.5,
    "detail": {
     "miamibeachfl": [
      370,
@@ -78,8 +78,8 @@
   },
   "venues": {
    "ok": true,
-   "raw": 46,
-   "secs": 6.5,
+   "raw": 45,
+   "secs": 5.6,
    "detail": null
   }
  },
@@ -90,23 +90,23 @@
  "new_today": 5,
  "feed_after_dedupe": {
   "tribe": 154,
-  "ical": 102,
-  "venues": 45,
+  "ical": 100,
+  "venues": 44,
   "hardrock": 23,
   "eventbrite": 242,
-  "kravis": 121,
+  "kravis": 119,
   "kaseya": 33
  },
  "covered_by_picks": 29,
  "library_non_events_dropped": 0,
- "library": 323,
+ "library": 326,
  "curated": 77,
- "feed": 720,
- "total": 797,
+ "feed": 715,
+ "total": 792,
  "free": 151,
- "paid": 517,
- "other": 129,
- "updated": "2026-12-05T18:45:24Z",
- "bytes": 785473,
- "finished": "2026-12-05T13:45:24.431264-05:00"
+ "paid": 514,
+ "other": 127,
+ "updated": "2026-12-06T03:09:14Z",
+ "bytes": 785271,
+ "finished": "2026-12-05T22:09:14.771091-05:00"
 }
