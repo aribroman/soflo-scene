@@ -1,5 +1,5 @@
 {
- "started": "2026-12-11T22:09:36.668084-05:00",
+ "started": "2026-12-12T20:56:20.810168-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,62 +9,62 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 3.9,
+   "secs": 4.9,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 421,
-   "secs": 0.9,
+   "raw": 406,
+   "secs": 2.6,
    "detail": {
-    "www.hollywoodfl.org#27": 102,
-    "www.ppines.com#27": 9,
-    "www.deerfield-beach.com#24": 12,
-    "www.hallandalebeachfl.gov#41": 17,
-    "www.wiltonmanors.gov#34": 23,
-    "www.oaklandparkfl.gov#31": 4,
-    "www.myboca.us#45": 185,
-    "www.myboca.us#48": 14,
+    "www.hollywoodfl.org#27": 101,
+    "www.ppines.com#27": 8,
+    "www.deerfield-beach.com#24": 10,
+    "www.hallandalebeachfl.gov#41": 16,
+    "www.wiltonmanors.gov#34": 21,
+    "www.oaklandparkfl.gov#31": 3,
+    "www.myboca.us#45": 181,
+    "www.myboca.us#48": 13,
     "www.myboca.us#60": 35,
-    "www.boynton-beach.org#25": 4,
+    "www.boynton-beach.org#25": 3,
     "www.village-npb.org#28": 0,
     "www.citynmb.com#14": 3,
     "www.southmiamifl.gov#23": 8,
-    "www.northmiamifl.gov#22": 5
+    "www.northmiamifl.gov#22": 4
    }
   },
   "kaseya": {
    "ok": true,
    "raw": 36,
-   "secs": 7.8,
+   "secs": 10.1,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 124,
-   "secs": 4.6,
+   "raw": 123,
+   "secs": 19.2,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 524,
-   "secs": 45.7,
+   "raw": 517,
+   "secs": 50.1,
    "detail": {
     "miamibeachfl": [
-     335,
-     93
+     331,
+     94
     ],
     "bandshell": [
      26,
      26
     ],
     "downtownwpb": [
-     351,
-     286
+     341,
+     277
     ],
     "wynwood": [
-     225,
-     55
+     230,
+     56
     ],
     "frost": [
      21,
@@ -78,8 +78,8 @@
   },
   "venues": {
    "ok": true,
-   "raw": 46,
-   "secs": 5.0,
+   "raw": 45,
+   "secs": 6.9,
    "detail": null
   }
  },
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 9,
+ "new_today": 4,
  "feed_after_dedupe": {
-  "tribe": 144,
-  "ical": 108,
-  "venues": 44,
+  "tribe": 142,
+  "ical": 103,
+  "venues": 43,
   "hardrock": 24,
-  "eventbrite": 290,
-  "kravis": 120,
+  "eventbrite": 266,
+  "kravis": 119,
   "kaseya": 34
  },
- "covered_by_picks": 31,
+ "covered_by_picks": 30,
  "library_non_events_dropped": 0,
- "library": 257,
- "curated": 57,
- "feed": 764,
- "total": 821,
- "free": 157,
- "paid": 533,
- "other": 131,
- "updated": "2026-12-12T03:10:27Z",
- "bytes": 754771,
- "finished": "2026-12-11T22:10:27.683533-05:00"
+ "library": 256,
+ "curated": 54,
+ "feed": 731,
+ "total": 785,
+ "free": 149,
+ "paid": 511,
+ "other": 125,
+ "updated": "2026-12-13T01:57:15Z",
+ "bytes": 730642,
+ "finished": "2026-12-12T20:57:15.461526-05:00"
 }
