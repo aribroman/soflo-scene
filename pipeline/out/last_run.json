@@ -1,5 +1,5 @@
 {
- "started": "2026-12-15T23:42:41.732048-05:00",
+ "started": "2026-12-16T14:51:18.759860-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,15 +9,15 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 5.6,
+   "secs": 4.7,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 403,
-   "secs": 1.1,
+   "raw": 406,
+   "secs": 1.2,
    "detail": {
-    "www.hollywoodfl.org#27": 95,
+    "www.hollywoodfl.org#27": 98,
     "www.ppines.com#27": 8,
     "www.deerfield-beach.com#24": 10,
     "www.hallandalebeachfl.gov#41": 16,
@@ -36,34 +36,34 @@
   "kaseya": {
    "ok": true,
    "raw": 36,
-   "secs": 9.3,
+   "secs": 10.6,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 123,
-   "secs": 26.4,
+   "raw": 124,
+   "secs": 17.5,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 501,
-   "secs": 50.6,
+   "raw": 496,
+   "secs": 69.0,
    "detail": {
     "miamibeachfl": [
-     329,
-     92
+     318,
+     91
     ],
     "bandshell": [
-     31,
-     31
+     30,
+     30
     ],
     "downtownwpb": [
-     326,
-     260
+     320,
+     257
     ],
     "wynwood": [
-     211,
+     209,
      52
     ],
     "frost": [
@@ -71,14 +71,14 @@
      10
     ],
     "artsgarage": [
-     58,
+     57,
      56
     ]
    }
   },
   "venues": {
    "ok": true,
-   "raw": 45,
+   "raw": 43,
    "secs": 6.0,
    "detail": null
   }
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 31,
+ "new_today": 3,
  "feed_after_dedupe": {
-  "tribe": 149,
-  "ical": 97,
-  "venues": 44,
+  "tribe": 147,
+  "ical": 95,
+  "venues": 42,
   "hardrock": 24,
-  "eventbrite": 274,
-  "kravis": 121,
+  "eventbrite": 266,
+  "kravis": 122,
   "kaseya": 34
  },
  "covered_by_picks": 25,
  "library_non_events_dropped": 0,
  "library": 231,
- "curated": 40,
- "feed": 743,
- "total": 783,
- "free": 154,
- "paid": 509,
- "other": 120,
- "updated": "2026-12-16T04:43:37Z",
- "bytes": 711927,
- "finished": "2026-12-15T23:43:37.911748-05:00"
+ "curated": 39,
+ "feed": 730,
+ "total": 769,
+ "free": 150,
+ "paid": 502,
+ "other": 117,
+ "updated": "2026-12-16T19:52:33Z",
+ "bytes": 701509,
+ "finished": "2026-12-16T14:52:33.317685-05:00"
 }
