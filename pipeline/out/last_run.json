@@ -1,5 +1,5 @@
 {
- "started": "2026-12-16T21:10:04.254089-05:00",
+ "started": "2026-12-17T11:25:08.725825-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,15 +9,15 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 5.1,
+   "secs": 5.7,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 404,
-   "secs": 1.1,
+   "raw": 406,
+   "secs": 0.8,
    "detail": {
-    "www.hollywoodfl.org#27": 97,
+    "www.hollywoodfl.org#27": 99,
     "www.ppines.com#27": 8,
     "www.deerfield-beach.com#24": 10,
     "www.hallandalebeachfl.gov#41": 15,
@@ -36,31 +36,31 @@
   "kaseya": {
    "ok": true,
    "raw": 36,
-   "secs": 10.3,
+   "secs": 10.0,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 123,
-   "secs": 21.7,
+   "raw": 124,
+   "secs": 24.8,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 496,
-   "secs": 49.3,
+   "raw": 485,
+   "secs": 50.3,
    "detail": {
     "miamibeachfl": [
-     318,
-     91
+     305,
+     89
     ],
     "bandshell": [
-     30,
-     30
+     29,
+     29
     ],
     "downtownwpb": [
-     320,
-     257
+     311,
+     248
     ],
     "wynwood": [
      209,
@@ -71,15 +71,15 @@
      10
     ],
     "artsgarage": [
-     57,
-     56
+     58,
+     57
     ]
    }
   },
   "venues": {
    "ok": true,
    "raw": 43,
-   "secs": 7.7,
+   "secs": 5.5,
    "detail": null
   }
  },
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 3,
+ "new_today": 5,
  "feed_after_dedupe": {
-  "tribe": 147,
-  "ical": 94,
+  "tribe": 144,
+  "ical": 95,
   "venues": 42,
   "hardrock": 24,
-  "eventbrite": 266,
-  "kravis": 121,
+  "eventbrite": 248,
+  "kravis": 122,
   "kaseya": 34
  },
  "covered_by_picks": 25,
  "library_non_events_dropped": 0,
- "library": 234,
+ "library": 218,
  "curated": 39,
- "feed": 728,
- "total": 767,
- "free": 150,
- "paid": 501,
+ "feed": 709,
+ "total": 748,
+ "free": 142,
+ "paid": 490,
  "other": 116,
- "updated": "2026-12-17T02:10:59Z",
- "bytes": 702954,
- "finished": "2026-12-16T21:10:59.521075-05:00"
+ "updated": "2026-12-17T16:26:03Z",
+ "bytes": 677186,
+ "finished": "2026-12-17T11:26:03.972907-05:00"
 }
