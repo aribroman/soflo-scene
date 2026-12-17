@@ -1,5 +1,5 @@
 {
- "started": "2026-12-16T14:51:18.759860-05:00",
+ "started": "2026-12-16T21:10:04.254089-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,18 +9,18 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 4.7,
+   "secs": 5.1,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 406,
-   "secs": 1.2,
+   "raw": 404,
+   "secs": 1.1,
    "detail": {
-    "www.hollywoodfl.org#27": 98,
+    "www.hollywoodfl.org#27": 97,
     "www.ppines.com#27": 8,
     "www.deerfield-beach.com#24": 10,
-    "www.hallandalebeachfl.gov#41": 16,
+    "www.hallandalebeachfl.gov#41": 15,
     "www.wiltonmanors.gov#34": 19,
     "www.oaklandparkfl.gov#31": 4,
     "www.myboca.us#45": 189,
@@ -36,19 +36,19 @@
   "kaseya": {
    "ok": true,
    "raw": 36,
-   "secs": 10.6,
+   "secs": 10.3,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 124,
-   "secs": 17.5,
+   "raw": 123,
+   "secs": 21.7,
    "detail": null
   },
   "tribe": {
    "ok": true,
    "raw": 496,
-   "secs": 69.0,
+   "secs": 49.3,
    "detail": {
     "miamibeachfl": [
      318,
@@ -79,7 +79,7 @@
   "venues": {
    "ok": true,
    "raw": 43,
-   "secs": 6.0,
+   "secs": 7.7,
    "detail": null
   }
  },
@@ -90,23 +90,23 @@
  "new_today": 3,
  "feed_after_dedupe": {
   "tribe": 147,
-  "ical": 95,
+  "ical": 94,
   "venues": 42,
   "hardrock": 24,
   "eventbrite": 266,
-  "kravis": 122,
+  "kravis": 121,
   "kaseya": 34
  },
  "covered_by_picks": 25,
  "library_non_events_dropped": 0,
- "library": 231,
+ "library": 234,
  "curated": 39,
- "feed": 730,
- "total": 769,
+ "feed": 728,
+ "total": 767,
  "free": 150,
- "paid": 502,
- "other": 117,
- "updated": "2026-12-16T19:52:33Z",
- "bytes": 701509,
- "finished": "2026-12-16T14:52:33.317685-05:00"
+ "paid": 501,
+ "other": 116,
+ "updated": "2026-12-17T02:10:59Z",
+ "bytes": 702954,
+ "finished": "2026-12-16T21:10:59.521075-05:00"
 }
