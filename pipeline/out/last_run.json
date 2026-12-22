@@ -1,5 +1,5 @@
 {
- "started": "2026-12-21T22:13:35.996982-05:00",
+ "started": "2026-12-22T12:28:33.903391-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,13 +9,13 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 4.1,
+   "secs": 4.7,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 266,
-   "secs": 0.9,
+   "raw": 276,
+   "secs": 0.8,
    "detail": {
     "www.hollywoodfl.org#27": "error: no calendar at https://www.hollywoodfl.org cat 27",
     "www.ppines.com#27": "error: no calendar at https://www.ppines.com cat 27",
@@ -23,7 +23,7 @@
     "www.hallandalebeachfl.gov#41": 9,
     "www.wiltonmanors.gov#34": 13,
     "www.oaklandparkfl.gov#31": 3,
-    "www.myboca.us#45": 183,
+    "www.myboca.us#45": 193,
     "www.myboca.us#48": 10,
     "www.myboca.us#60": 34,
     "www.boynton-beach.org#25": 2,
@@ -36,38 +36,38 @@
   "kaseya": {
    "ok": true,
    "raw": 32,
-   "secs": 7.7,
+   "secs": 9.5,
    "detail": null
   },
   "kravis": {
    "ok": true,
    "raw": 122,
-   "secs": 29.0,
+   "secs": 24.3,
    "detail": null
   },
   "tribe": {
    "ok": true,
    "raw": 447,
-   "secs": 38.4,
+   "secs": 67.3,
    "detail": {
     "miamibeachfl": [
-     290,
-     80
+     283,
+     81
     ],
     "bandshell": [
-     30,
-     30
+     31,
+     31
     ],
     "downtownwpb": [
-     286,
-     222
+     285,
+     220
     ],
     "wynwood": [
-     200,
+     198,
      50
     ],
     "frost": [
-     20,
+     19,
      9
     ],
     "artsgarage": [
@@ -79,7 +79,7 @@
   "venues": {
    "ok": true,
    "raw": 41,
-   "secs": 4.7,
+   "secs": 5.2,
    "detail": null
   }
  },
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 7,
+ "new_today": 11,
  "feed_after_dedupe": {
-  "tribe": 148,
-  "ical": 60,
+  "tribe": 150,
+  "ical": 68,
   "venues": 39,
   "hardrock": 24,
-  "eventbrite": 215,
+  "eventbrite": 212,
   "kravis": 121,
   "kaseya": 31
  },
  "covered_by_picks": 18,
  "library_non_events_dropped": 0,
- "library": 190,
+ "library": 197,
  "curated": 24,
- "feed": 638,
- "total": 662,
- "free": 109,
+ "feed": 645,
+ "total": 669,
+ "free": 108,
  "paid": 477,
- "other": 76,
- "updated": "2026-12-22T03:14:19Z",
- "bytes": 602056,
- "finished": "2026-12-21T22:14:19.179165-05:00"
+ "other": 84,
+ "updated": "2026-12-22T17:29:46Z",
+ "bytes": 613083,
+ "finished": "2026-12-22T12:29:46.212200-05:00"
 }
