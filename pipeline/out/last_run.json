@@ -1,5 +1,5 @@
 {
- "started": "2026-12-24T12:09:21.096886-05:00",
+ "started": "2026-12-24T21:21:12.852658-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,7 +9,7 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 3.8,
+   "secs": 4.5,
    "detail": null
   },
   "ical": {
@@ -36,19 +36,19 @@
   "kaseya": {
    "ok": true,
    "raw": 31,
-   "secs": 7.1,
+   "secs": 8.7,
    "detail": null
   },
   "kravis": {
    "ok": true,
    "raw": 122,
-   "secs": 21.3,
+   "secs": 3.9,
    "detail": null
   },
   "tribe": {
    "ok": true,
    "raw": 435,
-   "secs": 50.8,
+   "secs": 57.5,
    "detail": {
     "miamibeachfl": [
      273,
@@ -79,7 +79,7 @@
   "venues": {
    "ok": true,
    "raw": 41,
-   "secs": 6.1,
+   "secs": 5.9,
    "detail": null
   }
  },
@@ -99,14 +99,14 @@
  },
  "covered_by_picks": 16,
  "library_non_events_dropped": 0,
- "library": 191,
+ "library": 192,
  "curated": 23,
  "feed": 616,
  "total": 639,
  "free": 96,
  "paid": 457,
  "other": 86,
- "updated": "2026-12-24T17:10:16Z",
- "bytes": 591644,
- "finished": "2026-12-24T12:10:16.631023-05:00"
+ "updated": "2026-12-25T02:22:14Z",
+ "bytes": 592409,
+ "finished": "2026-12-24T21:22:14.832568-05:00"
 }
