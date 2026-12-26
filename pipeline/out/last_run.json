@@ -1,21 +1,22 @@
 {
- "started": "2026-12-25T12:10:23.436309-05:00",
+ "started": "2026-12-25T21:10:18.501667-05:00",
  "sources": {
   "eventbrite": {
-   "ok": false,
-   "error": "RuntimeError: eventbrite: every discovery page failed",
-   "used_last_good": 316
+   "ok": true,
+   "raw": 416,
+   "secs": 23.8,
+   "detail": null
   },
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 6.0,
+   "secs": 6.2,
    "detail": null
   },
   "ical": {
    "ok": true,
    "raw": 537,
-   "secs": 0.7,
+   "secs": 1.0,
    "detail": {
     "www.hollywoodfl.org#27": "error: no calendar at https://www.hollywoodfl.org cat 27",
     "www.ppines.com#27": "error: no calendar at https://www.ppines.com cat 27",
@@ -36,19 +37,19 @@
   "kaseya": {
    "ok": true,
    "raw": 32,
-   "secs": 8.7,
+   "secs": 9.0,
    "detail": null
   },
   "kravis": {
    "ok": true,
    "raw": 123,
-   "secs": 15.0,
+   "secs": 69.5,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 433,
-   "secs": 44.7,
+   "raw": 377,
+   "secs": 45.6,
    "detail": {
     "miamibeachfl": [
      270,
@@ -71,42 +72,40 @@
      10
     ],
     "artsgarage": [
-     56,
-     56
+     "error",
+     "Expecting value: line 1 column 1 (char 0)"
     ]
    }
   },
   "venues": {
    "ok": true,
    "raw": 41,
-   "secs": 6.1,
+   "secs": 5.8,
    "detail": null
   }
  },
- "errors": [
-  "eventbrite: RuntimeError: eventbrite: every discovery page failed"
- ],
+ "errors": [],
  "published": true,
- "new_today": 8,
+ "new_today": 250,
  "feed_after_dedupe": {
-  "tribe": 151,
+  "tribe": 102,
   "ical": 70,
-  "venues": 39,
+  "venues": 38,
   "hardrock": 24,
-  "eventbrite": 175,
+  "eventbrite": 404,
   "kravis": 122,
   "kaseya": 31
  },
- "covered_by_picks": 15,
+ "covered_by_picks": 16,
  "library_non_events_dropped": 0,
  "library": 209,
  "curated": 23,
- "feed": 612,
- "total": 635,
- "free": 92,
- "paid": 457,
+ "feed": 791,
+ "total": 814,
+ "free": 196,
+ "paid": 532,
  "other": 86,
- "updated": "2026-12-25T17:11:12Z",
- "bytes": 601489,
- "finished": "2026-12-25T12:11:12.907968-05:00"
+ "updated": "2026-12-26T02:11:33Z",
+ "bytes": 719192,
+ "finished": "2026-12-25T21:11:33.355878-05:00"
 }
