@@ -1,5 +1,5 @@
 {
- "started": "2026-12-26T11:11:54.344121-05:00",
+ "started": "2026-12-26T20:20:14.547434-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,13 +9,13 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 5.1,
+   "secs": 4.5,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 542,
-   "secs": 0.5,
+   "raw": 541,
+   "secs": 0.7,
    "detail": {
     "www.hollywoodfl.org#27": "error: no calendar at https://www.hollywoodfl.org cat 27",
     "www.ppines.com#27": "error: no calendar at https://www.ppines.com cat 27",
@@ -23,7 +23,7 @@
     "www.hallandalebeachfl.gov#41": 9,
     "www.wiltonmanors.gov#34": 13,
     "www.oaklandparkfl.gov#31": 3,
-    "www.myboca.us#45": 460,
+    "www.myboca.us#45": 459,
     "www.myboca.us#48": 8,
     "www.myboca.us#60": 35,
     "www.boynton-beach.org#25": 2,
@@ -35,20 +35,20 @@
   },
   "kaseya": {
    "ok": true,
-   "raw": 32,
-   "secs": 7.7,
+   "raw": 31,
+   "secs": 7.1,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 124,
-   "secs": 16.0,
+   "raw": 123,
+   "secs": 53.6,
    "detail": null
   },
   "tribe": {
    "ok": true,
    "raw": 434,
-   "secs": 44.3,
+   "secs": 49.0,
    "detail": {
     "miamibeachfl": [
      271,
@@ -78,8 +78,8 @@
   },
   "venues": {
    "ok": true,
-   "raw": 41,
-   "secs": 4.4,
+   "raw": 40,
+   "secs": 4.7,
    "detail": null
   }
  },
@@ -90,23 +90,23 @@
  "new_today": 7,
  "feed_after_dedupe": {
   "tribe": 151,
-  "ical": 70,
-  "venues": 38,
+  "ical": 69,
+  "venues": 37,
   "hardrock": 24,
   "eventbrite": 404,
-  "kravis": 123,
-  "kaseya": 31
+  "kravis": 122,
+  "kaseya": 30
  },
  "covered_by_picks": 16,
  "library_non_events_dropped": 0,
- "library": 211,
+ "library": 210,
  "curated": 23,
- "feed": 841,
- "total": 864,
- "free": 197,
- "paid": 581,
+ "feed": 837,
+ "total": 860,
+ "free": 196,
+ "paid": 578,
  "other": 86,
- "updated": "2026-12-26T16:12:44Z",
- "bytes": 762114,
- "finished": "2026-12-26T11:12:44.050385-05:00"
+ "updated": "2026-12-27T01:21:13Z",
+ "bytes": 758509,
+ "finished": "2026-12-26T20:21:13.275385-05:00"
 }
