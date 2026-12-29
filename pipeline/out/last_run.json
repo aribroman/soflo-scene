@@ -1,5 +1,5 @@
 {
- "started": "2026-12-28T15:43:20.589342-05:00",
+ "started": "2026-12-28T23:10:33.498550-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,7 +9,7 @@
   "hardrock": {
    "ok": true,
    "raw": 26,
-   "secs": 7.4,
+   "secs": 3.9,
    "detail": null
   },
   "ical": {
@@ -36,19 +36,19 @@
   "kaseya": {
    "ok": true,
    "raw": 30,
-   "secs": 7.0,
+   "secs": 6.1,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 123,
-   "secs": 18.8,
+   "raw": 124,
+   "secs": 18.4,
    "detail": null
   },
   "tribe": {
    "ok": true,
    "raw": 401,
-   "secs": 68.6,
+   "secs": 48.1,
    "detail": {
     "miamibeachfl": [
      269,
@@ -78,8 +78,8 @@
   },
   "venues": {
    "ok": true,
-   "raw": 42,
-   "secs": 4.1,
+   "raw": 41,
+   "secs": 4.4,
    "detail": null
   }
  },
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 9,
+ "new_today": 10,
  "feed_after_dedupe": {
   "tribe": 149,
   "ical": 67,
-  "venues": 40,
+  "venues": 39,
   "hardrock": 25,
   "eventbrite": 314,
-  "kravis": 123,
+  "kravis": 124,
   "kaseya": 29
  },
  "covered_by_picks": 3,
  "library_non_events_dropped": 0,
- "library": 224,
+ "library": 228,
  "curated": 9,
  "feed": 747,
  "total": 756,
- "free": 152,
- "paid": 522,
+ "free": 154,
+ "paid": 520,
  "other": 82,
- "updated": "2026-12-28T20:44:35Z",
- "bytes": 698090,
- "finished": "2026-12-28T15:44:35.294143-05:00"
+ "updated": "2026-12-29T04:11:27Z",
+ "bytes": 700999,
+ "finished": "2026-12-28T23:11:27.281469-05:00"
 }
