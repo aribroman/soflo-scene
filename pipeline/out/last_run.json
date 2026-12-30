@@ -1,20 +1,21 @@
 {
- "started": "2026-12-29T12:50:30.434498-05:00",
+ "started": "2026-12-29T21:34:52.118297-05:00",
  "sources": {
   "eventbrite": {
-   "ok": false,
-   "error": "RuntimeError: eventbrite: every discovery page failed",
-   "used_last_good": 381
+   "ok": true,
+   "raw": 397,
+   "secs": 27.7,
+   "detail": null
   },
   "hardrock": {
    "ok": true,
    "raw": 25,
-   "secs": 4.8,
+   "secs": 5.0,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 550,
+   "raw": 549,
    "secs": 1.0,
    "detail": {
     "www.hollywoodfl.org#27": "error: no calendar at https://www.hollywoodfl.org cat 27",
@@ -23,7 +24,7 @@
     "www.hallandalebeachfl.gov#41": 10,
     "www.wiltonmanors.gov#34": 11,
     "www.oaklandparkfl.gov#31": 3,
-    "www.myboca.us#45": 470,
+    "www.myboca.us#45": 469,
     "www.myboca.us#48": 8,
     "www.myboca.us#60": 34,
     "www.boynton-beach.org#25": 2,
@@ -36,19 +37,19 @@
   "kaseya": {
    "ok": true,
    "raw": 30,
-   "secs": 8.4,
+   "secs": 9.2,
    "detail": null
   },
   "kravis": {
    "ok": true,
    "raw": 125,
-   "secs": 31.2,
+   "secs": 27.6,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 400,
-   "secs": 62.0,
+   "raw": 345,
+   "secs": 44.6,
    "detail": {
     "miamibeachfl": [
      265,
@@ -71,42 +72,40 @@
      12
     ],
     "artsgarage": [
-     55,
-     55
+     "error",
+     "Expecting value: line 1 column 1 (char 0)"
     ]
    }
   },
   "venues": {
    "ok": true,
    "raw": 41,
-   "secs": 5.1,
+   "secs": 5.6,
    "detail": null
   }
  },
- "errors": [
-  "eventbrite: RuntimeError: eventbrite: every discovery page failed"
- ],
+ "errors": [],
  "published": true,
- "new_today": 6,
+ "new_today": 106,
  "feed_after_dedupe": {
-  "tribe": 151,
-  "ical": 67,
+  "tribe": 103,
+  "ical": 66,
   "venues": 39,
   "hardrock": 24,
-  "eventbrite": 313,
+  "eventbrite": 385,
   "kravis": 125,
   "kaseya": 29
  },
  "covered_by_picks": 3,
  "library_non_events_dropped": 0,
- "library": 214,
+ "library": 245,
  "curated": 9,
- "feed": 748,
- "total": 757,
- "free": 154,
- "paid": 521,
- "other": 82,
- "updated": "2026-12-29T17:51:58Z",
- "bytes": 690565,
- "finished": "2026-12-29T12:51:58.243325-05:00"
+ "feed": 771,
+ "total": 780,
+ "free": 160,
+ "paid": 539,
+ "other": 81,
+ "updated": "2026-12-30T02:35:44Z",
+ "bytes": 723518,
+ "finished": "2026-12-29T21:35:44.262877-05:00"
 }
