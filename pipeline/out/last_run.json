@@ -1,5 +1,5 @@
 {
- "started": "2026-12-30T12:33:49.486104-05:00",
+ "started": "2026-12-30T21:23:36.904125-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,13 +9,13 @@
   "hardrock": {
    "ok": true,
    "raw": 25,
-   "secs": 5.2,
+   "secs": 5.7,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 553,
-   "secs": 0.7,
+   "raw": 559,
+   "secs": 0.5,
    "detail": {
     "www.hollywoodfl.org#27": "error: no calendar at https://www.hollywoodfl.org cat 27",
     "www.ppines.com#27": "error: no calendar at https://www.ppines.com cat 27",
@@ -23,10 +23,10 @@
     "www.hallandalebeachfl.gov#41": 10,
     "www.wiltonmanors.gov#34": 11,
     "www.oaklandparkfl.gov#31": 3,
-    "www.myboca.us#45": 473,
-    "www.myboca.us#48": 8,
+    "www.myboca.us#45": 477,
+    "www.myboca.us#48": 9,
     "www.myboca.us#60": 34,
-    "www.boynton-beach.org#25": 2,
+    "www.boynton-beach.org#25": 3,
     "www.village-npb.org#28": 0,
     "www.citynmb.com#14": 0,
     "www.southmiamifl.gov#23": "error: no calendar at https://www.southmiamifl.gov cat 23",
@@ -36,19 +36,19 @@
   "kaseya": {
    "ok": true,
    "raw": 30,
-   "secs": 9.2,
+   "secs": 7.4,
    "detail": null
   },
   "kravis": {
    "ok": true,
    "raw": 125,
-   "secs": 24.9,
+   "secs": 26.0,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 392,
-   "secs": 55.0,
+   "raw": 394,
+   "secs": 59.6,
    "detail": {
     "miamibeachfl": [
      265,
@@ -71,15 +71,15 @@
      12
     ],
     "artsgarage": [
-     55,
-     55
+     57,
+     57
     ]
    }
   },
   "venues": {
    "ok": true,
-   "raw": 41,
-   "secs": 5.0,
+   "raw": 40,
+   "secs": 4.4,
    "detail": null
   }
  },
@@ -87,11 +87,11 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 4,
+ "new_today": 11,
  "feed_after_dedupe": {
-  "tribe": 151,
-  "ical": 66,
-  "venues": 39,
+  "tribe": 153,
+  "ical": 71,
+  "venues": 38,
   "hardrock": 25,
   "eventbrite": 385,
   "kravis": 125,
@@ -99,14 +99,14 @@
  },
  "covered_by_picks": 2,
  "library_non_events_dropped": 0,
- "library": 246,
+ "library": 251,
  "curated": 8,
- "feed": 820,
- "total": 828,
+ "feed": 826,
+ "total": 834,
  "free": 161,
- "paid": 586,
- "other": 81,
- "updated": "2026-12-30T17:34:51Z",
- "bytes": 764008,
- "finished": "2026-12-30T12:34:51.516730-05:00"
+ "paid": 587,
+ "other": 86,
+ "updated": "2026-12-31T02:24:41Z",
+ "bytes": 771404,
+ "finished": "2026-12-30T21:24:41.831363-05:00"
 }
