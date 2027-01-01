@@ -1,5 +1,5 @@
 {
- "started": "2026-12-31T12:47:16.451140-05:00",
+ "started": "2026-12-31T21:35:21.489589-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,13 +9,13 @@
   "hardrock": {
    "ok": true,
    "raw": 25,
-   "secs": 5.2,
+   "secs": 4.1,
    "detail": null
   },
   "ical": {
    "ok": true,
    "raw": 562,
-   "secs": 1.0,
+   "secs": 0.9,
    "detail": {
     "www.hollywoodfl.org#27": "error: no calendar at https://www.hollywoodfl.org cat 27",
     "www.ppines.com#27": "error: no calendar at https://www.ppines.com cat 27",
@@ -36,23 +36,23 @@
   "kaseya": {
    "ok": true,
    "raw": 30,
-   "secs": 7.2,
+   "secs": 8.1,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 126,
-   "secs": 24.7,
+   "raw": 124,
+   "secs": 29.0,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 390,
-   "secs": 60.7,
+   "raw": 335,
+   "secs": 127.4,
    "detail": {
     "miamibeachfl": [
-     257,
-     73
+     258,
+     74
     ],
     "bandshell": [
      32,
@@ -71,15 +71,15 @@
      12
     ],
     "artsgarage": [
-     56,
-     56
+     "error",
+     "HTTP 503 for https://www.artsgarage.org/wp-json/tribe/events/v1/events?start_date=2026-12-31&end_date=2027-04-30&per_pag"
     ]
    }
   },
   "venues": {
    "ok": true,
-   "raw": 40,
-   "secs": 4.7,
+   "raw": 39,
+   "secs": 5.3,
    "detail": null
   }
  },
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 6,
+ "new_today": 7,
  "feed_after_dedupe": {
-  "tribe": 151,
+  "tribe": 103,
   "ical": 71,
-  "venues": 38,
+  "venues": 37,
   "hardrock": 25,
   "eventbrite": 373,
-  "kravis": 126,
+  "kravis": 124,
   "kaseya": 29
  },
  "covered_by_picks": 2,
  "library_non_events_dropped": 0,
  "library": 253,
  "curated": 5,
- "feed": 813,
- "total": 818,
- "free": 154,
- "paid": 578,
- "other": 86,
- "updated": "2026-12-31T17:48:24Z",
- "bytes": 761332,
- "finished": "2026-12-31T12:48:24.298123-05:00"
+ "feed": 762,
+ "total": 767,
+ "free": 152,
+ "paid": 528,
+ "other": 87,
+ "updated": "2027-01-01T02:37:36Z",
+ "bytes": 719952,
+ "finished": "2026-12-31T21:37:36.276260-05:00"
 }
