@@ -1,5 +1,5 @@
 {
- "started": "2026-12-31T21:35:21.489589-05:00",
+ "started": "2027-01-01T13:03:31.592184-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,13 +9,13 @@
   "hardrock": {
    "ok": true,
    "raw": 25,
-   "secs": 4.1,
+   "secs": 6.7,
    "detail": null
   },
   "ical": {
    "ok": true,
-   "raw": 562,
-   "secs": 0.9,
+   "raw": 564,
+   "secs": 1.0,
    "detail": {
     "www.hollywoodfl.org#27": "error: no calendar at https://www.hollywoodfl.org cat 27",
     "www.ppines.com#27": "error: no calendar at https://www.ppines.com cat 27",
@@ -23,9 +23,9 @@
     "www.hallandalebeachfl.gov#41": 10,
     "www.wiltonmanors.gov#34": 11,
     "www.oaklandparkfl.gov#31": 3,
-    "www.myboca.us#45": 480,
+    "www.myboca.us#45": 481,
     "www.myboca.us#48": 9,
-    "www.myboca.us#60": 34,
+    "www.myboca.us#60": 35,
     "www.boynton-beach.org#25": 3,
     "www.village-npb.org#28": 0,
     "www.citynmb.com#14": 0,
@@ -36,50 +36,50 @@
   "kaseya": {
    "ok": true,
    "raw": 30,
-   "secs": 8.1,
+   "secs": 8.3,
    "detail": null
   },
   "kravis": {
    "ok": true,
    "raw": 124,
-   "secs": 29.0,
+   "secs": 24.2,
    "detail": null
   },
   "tribe": {
    "ok": true,
-   "raw": 335,
-   "secs": 127.4,
+   "raw": 385,
+   "secs": 103.5,
    "detail": {
     "miamibeachfl": [
-     258,
-     74
+     253,
+     72
     ],
     "bandshell": [
-     32,
-     32
+     31,
+     31
     ],
     "downtownwpb": [
-     233,
-     169
+     228,
+     164
     ],
     "wynwood": [
-     186,
-     48
+     188,
+     49
     ],
     "frost": [
      21,
      12
     ],
     "artsgarage": [
-     "error",
-     "HTTP 503 for https://www.artsgarage.org/wp-json/tribe/events/v1/events?start_date=2026-12-31&end_date=2027-04-30&per_pag"
+     57,
+     57
     ]
    }
   },
   "venues": {
    "ok": true,
    "raw": 39,
-   "secs": 5.3,
+   "secs": 5.1,
    "detail": null
   }
  },
@@ -87,26 +87,26 @@
   "eventbrite: RuntimeError: eventbrite: every discovery page failed"
  ],
  "published": true,
- "new_today": 7,
+ "new_today": 5,
  "feed_after_dedupe": {
-  "tribe": 103,
+  "tribe": 147,
   "ical": 71,
   "venues": 37,
   "hardrock": 25,
-  "eventbrite": 373,
+  "eventbrite": 330,
   "kravis": 124,
   "kaseya": 29
  },
- "covered_by_picks": 2,
+ "covered_by_picks": 0,
  "library_non_events_dropped": 0,
- "library": 253,
- "curated": 5,
- "feed": 762,
- "total": 767,
- "free": 152,
- "paid": 528,
- "other": 87,
- "updated": "2027-01-01T02:37:36Z",
- "bytes": 719952,
- "finished": "2026-12-31T21:37:36.276260-05:00"
+ "library": 260,
+ "curated": 0,
+ "feed": 763,
+ "total": 763,
+ "free": 138,
+ "paid": 540,
+ "other": 85,
+ "updated": "2027-01-01T18:05:21Z",
+ "bytes": 727541,
+ "finished": "2027-01-01T13:05:21.223920-05:00"
 }
