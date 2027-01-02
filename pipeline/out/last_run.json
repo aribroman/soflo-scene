@@ -1,5 +1,5 @@
 {
- "started": "2027-01-01T13:03:31.592184-05:00",
+ "started": "2027-01-01T21:33:27.852196-05:00",
  "sources": {
   "eventbrite": {
    "ok": false,
@@ -9,7 +9,7 @@
   "hardrock": {
    "ok": true,
    "raw": 25,
-   "secs": 6.7,
+   "secs": 5.3,
    "detail": null
   },
   "ical": {
@@ -36,19 +36,19 @@
   "kaseya": {
    "ok": true,
    "raw": 30,
-   "secs": 8.3,
+   "secs": 8.7,
    "detail": null
   },
   "kravis": {
    "ok": true,
-   "raw": 124,
-   "secs": 24.2,
+   "raw": 123,
+   "secs": 16.7,
    "detail": null
   },
   "tribe": {
    "ok": true,
    "raw": 385,
-   "secs": 103.5,
+   "secs": 41.8,
    "detail": {
     "miamibeachfl": [
      253,
@@ -94,19 +94,19 @@
   "venues": 37,
   "hardrock": 25,
   "eventbrite": 330,
-  "kravis": 124,
+  "kravis": 123,
   "kaseya": 29
  },
  "covered_by_picks": 0,
  "library_non_events_dropped": 0,
  "library": 260,
  "curated": 0,
- "feed": 763,
- "total": 763,
+ "feed": 762,
+ "total": 762,
  "free": 138,
- "paid": 540,
+ "paid": 539,
  "other": 85,
- "updated": "2027-01-01T18:05:21Z",
- "bytes": 727541,
- "finished": "2027-01-01T13:05:21.223920-05:00"
+ "updated": "2027-01-02T02:34:16Z",
+ "bytes": 726898,
+ "finished": "2027-01-01T21:34:16.338140-05:00"
 }
